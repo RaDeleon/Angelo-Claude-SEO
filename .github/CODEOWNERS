@@ -1,0 +1,33 @@
+# CODEOWNERS for claude-seo
+#
+# Every change to this repository routes review to @RaDeleon.
+# Sections below let us call out security-critical paths so a future
+# co-maintainer cannot accidentally land a change without the right
+# eyes on it.
+
+# Default owner — every file unless overridden below.
+*                                   @RaDeleon
+
+# Security-critical: SSRF + DNS rebinding + credential handling.
+scripts/url_safety.py               @RaDeleon
+scripts/google_auth.py              @RaDeleon
+scripts/backlinks_auth.py           @RaDeleon
+scripts/render_page.py              @RaDeleon
+scripts/fetch_page.py               @RaDeleon
+scripts/capture_screenshot.py       @RaDeleon
+tests/test_url_safety.py            @RaDeleon
+SECURITY.md                         @RaDeleon
+
+# Release + distribution: install scripts and version pinning are the
+# supply-chain surface.
+install.sh                          @RaDeleon
+install.ps1                         @RaDeleon
+.claude-plugin/plugin.json          @RaDeleon
+.claude-plugin/marketplace.json     @RaDeleon
+requirements.txt                    @RaDeleon
+pyproject.toml                      @RaDeleon
+CITATION.cff                        @RaDeleon
+
+# CI / governance.
+.github/                            @RaDeleon
+tests/test_manifest_consistency.py  @RaDeleon
