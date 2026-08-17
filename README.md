@@ -34,7 +34,6 @@ Run a full audit and watch parallel agents fan out across the site:
 
 ![Claude SEO /seo audit demo: parallel subagents producing a prioritized action plan](screenshots/seo-audit-demo.gif)
 
-[Watch the full demo on YouTube](https://www.youtube.com/watch?v=COMnNlUakQk)
 
 ## Table of Contents
 
